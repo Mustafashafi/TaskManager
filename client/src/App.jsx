@@ -3,7 +3,7 @@ import axios from 'axios';
 import { Plus, Trash2, Check, ListTodo, ClipboardList } from 'lucide-react';
 import './index.css';
 
-const API_URL = 'http://localhost:5000/api/tasks';
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api/tasks';
 
 function App() {
   const [tasks, setTasks] = useState([]);
